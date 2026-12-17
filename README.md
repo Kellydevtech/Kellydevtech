@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:08080A,55:3A1CFF,100:7C5CFF&text=Kelvin%20Kwadwo%20Ayisi&fontColor=F2F1EE&fontSize=48&fontAlignY=36&desc=developer%20%C2%B7%20ui%2Fux%20designer%20%C2%B7%20tech%20entrepreneur&descSize=16&descAlignY=56&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:08080A,55:3A1CFF,100:7C5CFF&text=Kelvin%20Kwadwo%20Ayisi&fontColor=F2F1EE&fontSize=48&fontAlignY=36&desc=software%20developer%20%C2%B7%20product%20builder&descSize=16&descAlignY=56&animation=fadeIn" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=1200&color=3DDC97&center=true&vCenter=true&width=560&lines=building+digital+experiences.;designing+intelligent+systems.;founder+%40+turbodata+gh.;shipping+from+ghana+%F0%9F%87%AC%F0%9F%87%AD" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2800&pause=1200&color=3DDC97&center=true&vCenter=true&width=560&lines=turning+ideas+into+practical+solutions.;fintech+%C2%B7+e-commerce+%C2%B7+automation.;build.+learn.+innovate.+repeat.;shipping+from+ghana+%F0%9F%87%AC%F0%9F%87%AD" />
 
 <br/>
 
@@ -18,19 +18,26 @@
 
 <br/>
 
+## Hi, I'm a Software Developer 👋
+
+I'm a software developer, technology enthusiast and product builder, passionate about turning ideas into practical digital solutions.
+
+I enjoy designing, developing and building software products that solve real-world problems, particularly across **FinTech**, **e-commerce**, **automation**, **financial systems** and **business technology**. My interests span frontend development, backend architecture, UI/UX design, API integrations and intelligent automation.
+
 ### <samp>~/whoami</samp>
 
 ```ts
 const kelly = {
   name:       "Kelvin Kwadwo Ayisi",
   base:       "Ghana 🇬🇭",
-  role:       "Software Developer · UI/UX Designer · Technology Entrepreneur",
+  role:       "Software Developer & Product Builder",
   business:   "Founder @ TurboData GH",
 
-  focus:      ["Web Development", "UI/UX", "AI & Automation", "Trading Tech"],
-  interests:  ["FinTech", "Digital Payments", "Algorithmic Trading", "African Tech"],
+  focus:      ["Frontend", "Backend Architecture", "UI/UX", "API Integrations", "Automation"],
+  interests:  ["Software Engineering", "FinTech & Digital Payments", "Artificial Intelligence",
+               "API Development", "Algorithmic Trading", "Business Automation"],
 
-  principle:  "build practical things. keep learning. ship.",
+  motto:      "build. learn. innovate. repeat.",
 } as const;
 ```
 
@@ -40,44 +47,66 @@ const kelly = {
 <tr>
 <td width="50%" valign="top">
 
-#### ◆ TurboData GH
-<sub>data bundles & airtime, delivered fast</sub>
+#### ◆ SAVORA
+<sub>digital susu, reimagined</sub>
 
-My live online business selling mobile data and airtime for MTN, Telecel and AirtelTigo, paid with Mobile Money or card.
+A rotating savings and contribution management platform inspired by Ghana's traditional susu system.
 
-<sub>`e-commerce` `momo` `entrepreneurship`</sub>
+<sub>`fintech` `savings` `groups`</sub>
 
 </td>
 <td width="50%" valign="top">
 
-#### ◆ MT5 Trading System
-<sub>multi-instrument automated trading</sub>
+#### ◆ CardHub
+<sub>gift cards, wallets & momo payouts</sub>
 
-Python and MetaTrader 5 system that scans markets, sizes positions by risk and manages trades with automated exits.
+A digital gift-card marketplace with redemption codes, customer wallets and mobile money withdrawals.
 
-<sub>`python` `mql5` `algo trading`</sub>
+<sub>`marketplace` `wallets` `momo`</sub>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-#### ◆ Event Ticketing Platform
-<sub>planned · discover, pay, get a qr ticket</sub>
+#### ◆ Edge Hub
+<sub>custom products, live previews</sub>
 
-Event discovery and ticket sales with Mobile Money or card, QR-code tickets, customer dashboards and admin tools.
+A template-based product customization platform with automated design placement and live previews.
 
-<sub>`web app` `fintech` `qr`</sub>
+<sub>`e-commerce` `design tools` `automation`</sub>
 
 </td>
 <td width="50%" valign="top">
 
-#### ◆ Shopify & Web Apps
-<sub>storefronts and dashboards</sub>
+#### ◆ MT5 Trading System
+<sub>multi-instrument algo trading</sub>
 
-Custom Shopify stores built for conversion, plus web app interfaces: auth, dashboards, marketplaces and admin panels.
+A Python and MQL5 algorithmic trading and risk management system that runs across multiple instruments.
 
-<sub>`shopify` `ui/ux` `dashboards`</sub>
+<sub>`python` `mql5` `risk management`</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### ◆ TurboData GH
+<sub>live · <a href="https://turbodatagh.store">turbodatagh.store</a></sub>
+
+A digital data bundle reselling platform serving the Ghanaian market.
+
+<sub>`e-commerce` `telecom` `entrepreneurship`</sub>
+
+</td>
+<td width="50%" valign="top">
+
+#### ◆ Your project next?
+<sub>open to collaboration</sub>
+
+I'm always interested in meaningful projects, new technologies and solutions that make a difference. [Get in touch](mailto:kelvinayisi75@gmail.com).
+
+<sub>`collaborate` `build`</sub>
 
 </td>
 </tr>
@@ -85,11 +114,28 @@ Custom Shopify stores built for conversion, plus web app interfaces: auth, dashb
 
 ### <samp>~/stack</samp>
 
-<img src="https://skillicons.dev/icons?i=html,css,js,py,react,vite,nodejs,wordpress&theme=dark&perline=12" />
-<br/>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,linux,vercel&theme=dark&perline=12" />
+<img src="https://skillicons.dev/icons?i=py,js,html,css,wordpress,git,github,figma&theme=dark&perline=12" />
 
-<sub><samp>+ shopify · mql5 · metatrader 5 · gsap · ai apis</samp></sub>
+<sub><samp>languages: python · javascript · html · css · mql5</samp></sub><br/>
+<sub><samp>platforms: wordpress · shopify · metatrader 5</samp></sub><br/>
+<sub><samp>tools: git & github · figma · google stitch · relume · claude code</samp></sub>
+
+### <samp>~/approach</samp>
+
+I believe in building software that solves actual problems. I enjoy taking an idea all the way:
+
+```
+concept → documentation → system architecture → ui/ux design → development → testing → deployment
+```
+
+I'm particularly interested in creating scalable technology for businesses and emerging markets, especially in Ghana and across Africa.
+
+### <samp>~/more</samp>
+
+- 🇬🇭 Based in Ghana
+- 💡 Into technology, innovation and entrepreneurship
+- 🧪 Always learning, experimenting and building
+- 🛠️ Focused on useful products and getting better as an engineer
 
 ### <samp>~/stats</samp>
 
@@ -112,17 +158,18 @@ Custom Shopify stores built for conversion, plus web app interfaces: auth, dashb
 
 <div align="center">
 
-<samp>
+### 🤝 Let's Connect
 
-technology should solve real problems —<br/>
-designed with care, built to last,<br/>
-and made for ghana and africa.
+I'm always interested in collaborating on meaningful projects,<br/>
+exploring new technologies and building solutions that make a difference.
 
-</samp>
+<br/>
+
+<samp><b>build. learn. innovate. repeat.</b></samp>
 
 <br/><br/>
 
-<sub><samp>kellydevtech — design · build · launch &nbsp;·&nbsp; made in ghana</samp></sub>
+<sub><samp>kellydevtech — made in ghana 🇬🇭</samp></sub>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:7C5CFF,45:3A1CFF,100:08080A&section=footer" width="100%" />
 
