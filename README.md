@@ -7,12 +7,10 @@
 <br/>
 
 <a href="https://github.com/Kellydevtech"><img src="https://img.shields.io/github/followers/Kellydevtech?label=followers&style=flat-square&color=08080A&labelColor=08080A&logo=github&logoColor=3DDC97" /></a>
+<a href="https://myportfolio-seven-sigma-91.vercel.app"><img src="https://img.shields.io/badge/portfolio-view%20site-08080A?style=flat-square&logo=vercel&logoColor=3DDC97&labelColor=08080A" alt="Portfolio" /></a>
 <a href="https://turbodatagh.store"><img src="https://img.shields.io/badge/business-turbodatagh.store-08080A?style=flat-square&logo=googlechrome&logoColor=3DDC97&labelColor=08080A" alt="TurboData GH" /></a>
 <a href="mailto:kelvinayisi75@gmail.com"><img src="https://img.shields.io/badge/email-kelvinayisi75-08080A?style=flat-square&logo=gmail&logoColor=3DDC97&labelColor=08080A" alt="Email" /></a>
 <a href="https://www.tiktok.com/@yng.kelly7"><img src="https://img.shields.io/badge/tiktok-yng.kelly7-08080A?style=flat-square&logo=tiktok&logoColor=3DDC97&labelColor=08080A" alt="TikTok" /></a>
-<!-- Portfolio badge: replace PORTFOLIO_URL with your Vercel address (both places), then delete these comment markers
-<a href="https://PORTFOLIO_URL"><img src="https://img.shields.io/badge/portfolio-PORTFOLIO_URL-08080A?style=flat-square&logo=vercel&logoColor=3DDC97&labelColor=08080A" alt="Portfolio" /></a>
--->
 
 </div>
 
