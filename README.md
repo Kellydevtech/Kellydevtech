@@ -33,7 +33,8 @@ const kelly = {
   role:       "Software Developer & Product Builder",
   business:   "Founder @ TurboData GH",
 
-  focus:      ["Frontend", "Backend Architecture", "UI/UX", "API Integrations", "Automation"],
+  focus:      ["Full-stack Web", "Backend Architecture", "UI/UX", "API Integrations", "Automation"],
+  stack:      ["TypeScript", "Next.js", "Supabase", "Python", "MetaTrader 5"],
   interests:  ["Software Engineering", "FinTech & Digital Payments", "Artificial Intelligence",
                "API Development", "Algorithmic Trading", "Business Automation"],
 
@@ -57,12 +58,34 @@ A rotating savings and contribution management platform inspired by Ghana's trad
 </td>
 <td width="50%" valign="top">
 
-#### ◆ CardHub
-<sub>gift cards, wallets & momo payouts</sub>
+#### ◆ eGotickets
+<sub>event ticketing for ghana · egotickets.live</sub>
 
-A digital gift-card marketplace with redemption codes, customer wallets and mobile money withdrawals.
+Event discovery and ticket sales with Mobile Money checkout, QR tickets and PDF tickets, run from an admin-managed catalogue.
 
-<sub>`marketplace` `wallets` `momo`</sub>
+<sub>`next.js` `typescript` `supabase` `tailwind`</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### ◆ MT5 Multi-Instrument Scanner
+<sub>market scanning & automated execution</sub>
+
+A broker-agnostic Python system for MetaTrader 5 that discovers instruments, scans 150+ markets, and executes with risk policies and safety stops.
+
+<sub>`python` `metatrader5` `pandas` `risk management`</sub>
+
+</td>
+<td width="50%" valign="top">
+
+#### ◆ AI-Assisted Trading Bot
+<sub>strategies reviewed by an llm</sub>
+
+Multi-timeframe analysis (EMA, RSI, ATR) across six strategies, a news filter, backtesting, and an AI review layer using Llama via Groq.
+
+<sub>`python` `groq` `backtesting` `ai`</sub>
 
 </td>
 </tr>
@@ -79,18 +102,6 @@ A template-based product customization platform with automated design placement 
 </td>
 <td width="50%" valign="top">
 
-#### ◆ MT5 Trading System
-<sub>multi-instrument algo trading</sub>
-
-A Python and MQL5 algorithmic trading and risk management system that runs across multiple instruments.
-
-<sub>`python` `mql5` `risk management`</sub>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
 #### ◆ TurboData GH
 <sub>live · <a href="https://turbodatagh.store">turbodatagh.store</a></sub>
 
@@ -99,25 +110,22 @@ A digital data bundle reselling platform serving the Ghanaian market.
 <sub>`e-commerce` `telecom` `entrepreneurship`</sub>
 
 </td>
-<td width="50%" valign="top">
-
-#### ◆ Your project next?
-<sub>open to collaboration</sub>
-
-I'm always interested in meaningful projects, new technologies and solutions that make a difference. [Get in touch](mailto:kelvinayisi75@gmail.com).
-
-<sub>`collaborate` `build`</sub>
-
-</td>
 </tr>
 </table>
 
+<sub><samp>also: a REST API in express · an 8086 assembly maze game · this portfolio in react + gsap</samp></sub>
+
 ### <samp>~/stack</samp>
 
-<img src="https://skillicons.dev/icons?i=py,js,html,css,wordpress,git,github,figma&theme=dark&perline=12" />
+<img src="https://skillicons.dev/icons?i=ts,js,py,html,css,react,nextjs,tailwind,nodejs,express&theme=dark&perline=12" />
+<br/>
+<img src="https://skillicons.dev/icons?i=supabase,postgres,vite,vercel,githubactions,git,github,wordpress,figma,vscode&theme=dark&perline=12" />
 
-<sub><samp>languages: python · javascript · html · css · mql5</samp></sub><br/>
-<sub><samp>platforms: wordpress · shopify · metatrader 5</samp></sub><br/>
+<sub><samp>languages: typescript · javascript · python · html · css · 8086 assembly · mql5</samp></sub><br/>
+<sub><samp>frameworks: next.js · react · tailwind css · node.js · express · gsap</samp></sub><br/>
+<sub><samp>data & backend: supabase · postgresql · pandas · rest apis</samp></sub><br/>
+<sub><samp>trading & ai: metatrader 5 · groq (llama) · backtesting</samp></sub><br/>
+<sub><samp>platforms: wordpress · shopify · vercel · github actions</samp></sub><br/>
 <sub><samp>tools: git & github · figma · google stitch · relume · claude code</samp></sub>
 
 ### <samp>~/approach</samp>
