@@ -121,7 +121,7 @@ A digital data bundle reselling platform serving the Ghanaian market.
 <br/>
 <img src="https://skillicons.dev/icons?i=supabase,postgres,vite,vercel,githubactions,git,github,wordpress,figma,vscode&theme=dark&perline=12" />
 
-<sub><samp>languages: typescript · javascript · python · html · css · 8086 assembly · mql5</samp></sub><br/>
+<sub><samp>languages: typescript · javascript · python · html · css · 8086 assembly</samp></sub><br/>
 <sub><samp>frameworks: next.js · react · tailwind css · node.js · express · gsap</samp></sub><br/>
 <sub><samp>data & backend: supabase · postgresql · pandas · rest apis</samp></sub><br/>
 <sub><samp>trading & ai: metatrader 5 · groq (llama) · backtesting</samp></sub><br/>
