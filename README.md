@@ -58,12 +58,12 @@ A rotating savings and contribution management platform inspired by Ghana's trad
 </td>
 <td width="50%" valign="top">
 
-#### ◆ eGotickets
-<sub>event ticketing for ghana · egotickets.live</sub>
+#### ◆ Edge Hub
+<sub>custom products, live previews</sub>
 
-Event discovery and ticket sales with Mobile Money checkout, QR tickets and PDF tickets, run from an admin-managed catalogue.
+A template-based product customization platform with automated design placement and live previews.
 
-<sub>`next.js` `typescript` `supabase` `tailwind`</sub>
+<sub>`e-commerce` `design tools` `automation`</sub>
 
 </td>
 </tr>
@@ -90,17 +90,7 @@ Multi-timeframe analysis (EMA, RSI, ATR) across six strategies, a news filter, b
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-#### ◆ Edge Hub
-<sub>custom products, live previews</sub>
-
-A template-based product customization platform with automated design placement and live previews.
-
-<sub>`e-commerce` `design tools` `automation`</sub>
-
-</td>
-<td width="50%" valign="top">
+<td colspan="2" valign="top">
 
 #### ◆ TurboData GH
 <sub>live · <a href="https://turbodatagh.store">turbodatagh.store</a></sub>
