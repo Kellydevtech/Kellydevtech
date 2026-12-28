@@ -56,12 +56,12 @@ A rotating savings and contribution management platform inspired by Ghana's trad
 </td>
 <td width="50%" valign="top">
 
-#### ◆ Edge Hub
-<sub>custom products, live previews</sub>
+#### ◆ EDGE CUSTOMIZE
+<sub>in progress · custom gifts, printing & design</sub>
 
-A template-based product customization platform with automated design placement and live previews.
+A product customization website for Ghana: customers pick a template, add their photos and text, and see a live preview while the design is placed automatically.
 
-<sub>`e-commerce` `design tools` `automation`</sub>
+<sub>`next.js` `prisma` `supabase` `better auth`</sub>
 
 </td>
 </tr>
@@ -88,7 +88,17 @@ Multi-timeframe analysis (EMA, RSI, ATR) across six strategies, a news filter, b
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
+
+#### ◆ LINOBS FABRICS
+<sub>in progress · online fabric & fashion store</sub>
+
+An online fabric and fashion store for Ghana with an admin-managed catalogue, staff roles with two-step login, and a cart that sends orders to the shop on WhatsApp.
+
+<sub>`next.js` `drizzle` `postgresql` `better auth`</sub>
+
+</td>
+<td width="50%" valign="top">
 
 #### ◆ TurboData GH
 <sub>live · <a href="https://turbodatagh.store">turbodatagh.store</a></sub>
@@ -107,11 +117,12 @@ A digital data bundle reselling platform serving the Ghanaian market.
 
 <img src="https://skillicons.dev/icons?i=ts,js,py,html,css,react,nextjs,tailwind,nodejs,express&theme=dark&perline=12" />
 <br/>
-<img src="https://skillicons.dev/icons?i=supabase,postgres,vite,vercel,githubactions,git,github,wordpress,figma,vscode&theme=dark&perline=12" />
+<img src="https://skillicons.dev/icons?i=supabase,postgres,prisma,vite,vercel,githubactions,git,github,wordpress,figma,vscode&theme=dark&perline=12" />
 
 <sub><samp>languages: typescript · javascript · python · html · css · 8086 assembly</samp></sub><br/>
-<sub><samp>frameworks: next.js · react · tailwind css · node.js · express · gsap</samp></sub><br/>
-<sub><samp>data & backend: supabase · postgresql · pandas · rest apis</samp></sub><br/>
+<sub><samp>frameworks: next.js · react · tailwind css · radix ui · node.js · express · gsap</samp></sub><br/>
+<sub><samp>data & backend: supabase · postgresql · prisma · drizzle orm · better auth · zod · pandas · rest apis</samp></sub><br/>
+<sub><samp>testing: vitest · playwright · axe accessibility checks</samp></sub><br/>
 <sub><samp>trading & ai: metatrader 5 · groq (llama) · backtesting</samp></sub><br/>
 <sub><samp>platforms: wordpress · shopify · vercel · github actions</samp></sub><br/>
 <sub><samp>tools: git & github · figma · google stitch · relume · claude code</samp></sub>
