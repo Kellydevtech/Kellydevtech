@@ -57,7 +57,7 @@ A rotating savings and contribution management platform inspired by Ghana's trad
 <td width="50%" valign="top">
 
 #### ◆ EDGE CUSTOMIZE
-<sub>in progress · custom gifts, printing & design</sub>
+<sub>in progress · <a href="https://edge-customise.vercel.app">edge-customise.vercel.app</a></sub>
 
 A product customization website for Ghana: customers pick a template, add their photos and text, and see a live preview while the design is placed automatically.
 
@@ -91,7 +91,7 @@ Multi-timeframe analysis (EMA, RSI, ATR) across six strategies, a news filter, b
 <td width="50%" valign="top">
 
 #### ◆ LINOBS FABRICS
-<sub>in progress · online fabric & fashion store</sub>
+<sub>in progress · <a href="https://linobs-fabrics.vercel.app">linobs-fabrics.vercel.app</a></sub>
 
 An online fabric and fashion store for Ghana with an admin-managed catalogue, staff roles with two-step login, and a cart that sends orders to the shop on WhatsApp.
 
