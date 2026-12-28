@@ -90,7 +90,7 @@ Multi-timeframe analysis (EMA, RSI, ATR) across six strategies, a news filter, b
 <tr>
 <td width="50%" valign="top">
 
-#### ◆ LINOBS FABRICS
+#### ◆ LINOB'S FABRICS
 <sub>in progress · <a href="https://linobs-fabrics.vercel.app">linobs-fabrics.vercel.app</a></sub>
 
 An online fabric and fashion store for Ghana with an admin-managed catalogue, staff roles with two-step login, and a cart that sends orders to the shop on WhatsApp.
