@@ -32,7 +32,7 @@ const kelly = {
   business:   "Founder @ TurboData GH",
 
   focus:      ["Full-stack Web", "Backend Architecture", "UI/UX", "API Integrations", "Automation"],
-  stack:      ["TypeScript", "Next.js", "Supabase", "Python", "MetaTrader 5"],
+  stack:      ["TypeScript", "Next.js", "PostgreSQL", "Supabase", "Python"],
   interests:  ["Software Engineering", "FinTech & Digital Payments", "Artificial Intelligence",
                "API Development", "Algorithmic Trading", "Business Automation"],
 
@@ -115,17 +115,23 @@ A digital data bundle reselling platform serving the Ghanaian market.
 
 ### <samp>~/stack</samp>
 
-<img src="https://skillicons.dev/icons?i=ts,js,py,html,css,react,nextjs,tailwind,nodejs,express&theme=dark&perline=12" />
+<img src="https://skillicons.dev/icons?i=ts,js,py,html,css,react,nextjs,vite,tailwind,nodejs,express&theme=dark&perline=11" />
 <br/>
-<img src="https://skillicons.dev/icons?i=supabase,postgres,prisma,vite,vercel,githubactions,git,github,wordpress,figma,vscode&theme=dark&perline=12" />
+<img src="https://skillicons.dev/icons?i=postgres,supabase,prisma,git,github,githubactions,vercel,wordpress,figma,vscode&theme=dark&perline=11" />
 
-<sub><samp>languages: typescript · javascript · python · html · css · 8086 assembly</samp></sub><br/>
-<sub><samp>frameworks: next.js · react · tailwind css · shadcn/ui · radix ui · node.js · express · gsap</samp></sub><br/>
-<sub><samp>data & backend: supabase · postgresql · prisma · drizzle orm · better auth · zod · pandas · rest apis</samp></sub><br/>
-<sub><samp>testing: vitest · playwright · axe accessibility checks</samp></sub><br/>
-<sub><samp>trading & ai: metatrader 5 · groq (llama) · backtesting</samp></sub><br/>
-<sub><samp>platforms: wordpress · shopify · vercel · github actions</samp></sub><br/>
-<sub><samp>tools: git & github · figma · google stitch · relume · claude code</samp></sub>
+<sub><samp><b>languages</b> · typescript · javascript · python · sql (pl/pgsql) · html · css · 8086 assembly</samp></sub><br/>
+<sub><samp><b>frontend</b> · react · next.js (app router) · vite · react router · tailwind css · shadcn/ui · radix ui · base ui · motion · gsap · lenis · lucide icons</samp></sub><br/>
+<sub><samp><b>backend</b> · node.js · express · next.js server actions · zod · rest apis</samp></sub><br/>
+<sub><samp><b>databases</b> · postgresql · supabase · prisma · drizzle orm · pglite</samp></sub><br/>
+<sub><samp><b>auth</b> · better auth (passkeys, two-step login) · supabase auth</samp></sub><br/>
+<sub><samp><b>files & media</b> · sharp · pdf-lib · qr codes · photoshop (psd) templates · s3-compatible storage</samp></sub><br/>
+<sub><samp><b>payments</b> · mobile money integrations</samp></sub><br/>
+<sub><samp><b>testing</b> · vitest · playwright · testing library · axe accessibility checks</samp></sub><br/>
+<sub><samp><b>code quality</b> · eslint · oxlint · prettier · typescript strict mode</samp></sub><br/>
+<sub><samp><b>trading & ai</b> · metatrader 5 python api · pandas · groq (llama) · backtesting</samp></sub><br/>
+<sub><samp><b>devops</b> · git & github · github actions · dependabot · vercel</samp></sub><br/>
+<sub><samp><b>platforms</b> · wordpress · shopify</samp></sub><br/>
+<sub><samp><b>design & tools</b> · figma · google stitch · relume · vs code · emu8086 · claude code</samp></sub>
 
 ### <samp>~/approach</samp>
 
