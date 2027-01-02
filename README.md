@@ -47,11 +47,11 @@ const kelly = {
 <td width="50%" valign="top">
 
 #### ◆ SAVORA
-<sub>digital susu, reimagined</sub>
+<sub>in progress · digital susu, reimagined</sub>
 
-A rotating savings and contribution management platform inspired by Ghana's traditional susu system.
+Digital susu and savings for Ghana, inspired by the traditional susu system: rotating susu, personal savings and group goals. Accounts, profiles and staff roles are built; savings features come next.
 
-<sub>`fintech` `savings` `groups`</sub>
+<sub>`next.js` `supabase` `shadcn/ui` `fintech`</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -93,7 +93,7 @@ Multi-timeframe analysis (EMA, RSI, ATR) across six strategies, a news filter, b
 #### ◆ LINOB'S FABRICS
 <sub>in progress · <a href="https://linobs-fabrics.vercel.app">linobs-fabrics.vercel.app</a></sub>
 
-An online fabric and fashion store for Ghana with an admin-managed catalogue, staff roles with two-step login, and a cart that sends orders to the shop on WhatsApp.
+An online fabric and fashion store for Ghana with an admin-managed catalogue and gallery, staff roles with two-step login, and WhatsApp orders that show a picture of every cloth and colour chosen.
 
 <sub>`next.js` `drizzle` `postgresql` `better auth`</sub>
 
@@ -120,7 +120,7 @@ A digital data bundle reselling platform serving the Ghanaian market.
 <img src="https://skillicons.dev/icons?i=supabase,postgres,prisma,vite,vercel,githubactions,git,github,wordpress,figma,vscode&theme=dark&perline=12" />
 
 <sub><samp>languages: typescript · javascript · python · html · css · 8086 assembly</samp></sub><br/>
-<sub><samp>frameworks: next.js · react · tailwind css · radix ui · node.js · express · gsap</samp></sub><br/>
+<sub><samp>frameworks: next.js · react · tailwind css · shadcn/ui · radix ui · node.js · express · gsap</samp></sub><br/>
 <sub><samp>data & backend: supabase · postgresql · prisma · drizzle orm · better auth · zod · pandas · rest apis</samp></sub><br/>
 <sub><samp>testing: vitest · playwright · axe accessibility checks</samp></sub><br/>
 <sub><samp>trading & ai: metatrader 5 · groq (llama) · backtesting</samp></sub><br/>
